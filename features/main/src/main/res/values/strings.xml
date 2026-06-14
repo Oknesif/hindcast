@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- States -->
+    <string name="main_no_location_title">No location yet</string>
+    <string name="main_no_location_body">Add a city or turn on location to see the weather.</string>
+    <string name="main_add_location">Add location</string>
+    <string name="main_error_title">Couldn\'t load weather</string>
+    <string name="main_retry">Retry</string>
+    <string name="main_change_location">Change location</string>
+
+    <!-- Forecast -->
+    <string name="main_forecast_header">7-DAY FORECAST</string>
+    <string name="main_low">Low</string>
+    <string name="main_high">High</string>
+
+    <!-- FeelsBlock -->
+    <string name="main_feels_like">Feels like %1$d°</string>
+    <string name="main_delta_warmer">%1$d° warmer than yesterday</string>
+    <string name="main_delta_cooler">%1$d° cooler than yesterday</string>
+    <string name="main_delta_same">Same as yesterday</string>
+
+    <!-- Freshness footer -->
+    <string name="main_freshness_just_now">Updated just now</string>
+    <string name="main_freshness_minutes">Updated %1$d min ago</string>
+    <string name="main_freshness_hours">Updated %1$dh ago</string>
+    <string name="main_freshness_line">%1$s · %2$s</string>
+    <string name="main_freshness_offline">%1$s · offline</string>
+</resources>

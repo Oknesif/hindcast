@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_title">Locations</string>
+    <string name="locations_back">Back</string>
+    <string name="locations_current">CURRENT LOCATION</string>
+    <string name="locations_saved">SAVED</string>
+    <string name="locations_search_placeholder">Search for a city</string>
+    <string name="locations_clear">Clear</string>
+    <string name="locations_add">Add</string>
+    <string name="locations_no_matches">No matches for \"%1$s\".</string>
+
+    <!-- Compact vs-yesterday delta on saved rows -->
+    <string name="locations_vs_yest_warmer">+%1$d° vs yest.</string>
+    <string name="locations_vs_yest_cooler">%1$d° vs yest.</string>
+    <string name="locations_vs_yest_neutral">0° vs yest.</string>
+</resources>
