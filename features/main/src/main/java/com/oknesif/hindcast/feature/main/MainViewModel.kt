@@ -119,7 +119,7 @@ class MainViewModel @Inject constructor(
                     val cached = weatherRepository.observeWeather(city.id).first()
                     val outdated = cached != null &&
                         (clock.millis() - cached.fetchedAt).milliseconds >= staleAfter
-                    if (outdated) refresh() // silent (showIndicator defaults to false)
+                    if (cached == null || outdated) refresh() // silent (showIndicator defaults to false)
                 }
         }
     }
